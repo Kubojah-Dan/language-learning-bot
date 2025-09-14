@@ -1,0 +1,42 @@
+{
+  "de": {
+    "greetings_01": {
+      "prompt": "Say 'Hello' in German.",
+      "expected": ["hallo"],
+      "feedback_correct": "Gut gemacht! 'Hallo' means 'Hello'. You get 10 points.",
+      "feedback_incorrect": "Not quite. The correct answer is 'Hallo'. Repeat after me: Hallo."
+    },
+    "numbers_01": {
+      "prompt": "How do you say 'one' in German?",
+      "expected": ["eins"],
+      "feedback_correct": "Perfekt! 'Eins' is correct. You earned 10 points.",
+      "feedback_incorrect": "Close! Try saying 'eins'. Repeat after me: eins."
+    },
+    "colors_01": {
+        "prompt": "What is the word for 'red' in German?",
+        "expected": ["rot"],
+        "feedback_correct": "Genau! 'Rot' is red. Plus 10 points!",
+        "feedback_incorrect": "The correct word is 'rot'. Let's try again: rot."
+    }
+  },
+  "jp": {
+    "greetings_01": {
+      "prompt": "Say 'Hello' in Japanese.",
+      "expected": ["こんにちは"],
+      "feedback_correct": "Sugoi! 'Konnichiwa' is correct. You get 10 points.",
+      "feedback_incorrect": "Not quite. The correct answer is 'Konnichiwa'. Repeat after me: こんにちは."
+    },
+    "numbers_01": {
+      "prompt": "How do you say 'one' in Japanese?",
+      "expected": ["いち"],
+      "feedback_correct": "Perfect! 'Ichi' is correct. You earned 10 points.",
+      "feedback_incorrect": "Close! Try saying 'ichi'. Repeat after me: いち."
+    },
+    "colors_01": {
+        "prompt": "What is the word for 'red' in Japanese?",
+        "expected": ["あか"],
+        "feedback_correct": "That's right! 'Aka' means red. Plus 10 points!",
+        "feedback_incorrect": "The correct word is 'aka'. Let's try again: あか."
+    }
+  }
+}

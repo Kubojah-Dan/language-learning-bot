@@ -1,0 +1,18 @@
+[Unit]
+Description=Language Learning Companion Bot
+After=network.target sound.target
+
+[Service]
+# IMPORTANT: Update User and paths below to match your setup
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/language-learning-bot
+ExecStart=/home/pi/language-learning-bot/venv/bin/python /home/pi/language-learning-bot/src/main/run_bot.py --lang de --user pi_user
+Restart=on-failure
+RestartSec=5s
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=languagebot
+
+[Install]
+WantedBy=multi-user.target

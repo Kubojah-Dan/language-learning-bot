@@ -1,0 +1,44 @@
+language,category,intent_id,canonical,english_translation,variant_1,variant_2,variant_3,variant_4
+jp,greetings,greetings_01,こんにちは,hello,こんにちは,こんちは,どうも,こんにちは
+jp,greetings,greetings_02,おはようございます,good morning,おはようございます,おはよう,おはようございます,朝ですね
+jp,greetings,greetings_03,こんばんは,good evening,こんばんは,こんばんは,今晩は,夜ですね
+jp,greetings,greetings_04,さようなら,goodbye,さようなら,さよなら,じゃあね,またね
+jp,greetings,greetings_05,お元気ですか,how are you,お元気ですか,元気,元気ですか,調子はどう
+jp,greetings,greetings_06,はい元気です,i am fine,はい元気です,元気です,元気だよ,はい元気
+jp,greetings,greetings_07,ありがとうございます,thank you,ありがとうございます,ありがとう,どうもありがとう,感謝します
+jp,greetings,greetings_08,どういたしまして,you're welcome,どういたしまして,いえいえ,とんでもないです,こちらこそ
+jp,greetings,greetings_09,すみません,excuse me,すみません,すいません,ちょっとすみません,失礼します
+jp,greetings,greetings_10,おやすみなさい,good night,おやすみなさい,おやすみ,おやすみなさい,ゆっくり休んで
+jp,numbers,numbers_01,いち,one,いち,一,いちです,ひとつ
+jp,numbers,numbers_02,に,two,に,二,にです,ふたつ
+jp,numbers,numbers_03,さん,three,さん,三,さんです,みっつ
+jp,numbers,numbers_04,よん,four,よん,四,よんです,よっつ
+jp,numbers,numbers_05,ご,five,ご,五,ごです,いつつ
+jp,numbers,numbers_06,ろく,six,ろく,六,ろくです,むっつ
+jp,numbers,numbers_07,なな,seven,なな,七,ななです,ななつ
+jp,numbers,numbers_08,はち,eight,はち,八,はちです,やっつ
+jp,numbers,numbers_09,きゅう,nine,きゅう,九,きゅうです,ここのつ
+jp,numbers,numbers_10,じゅう,ten,じゅう,十,じゅうです,とお
+jp,colors,colors_01,あか,red,あか,赤,赤色,赤いです
+jp,colors,colors_02,あお,blue,あお,青,青色,青いです
+jp,colors,colors_03,みどり,green,みどり,緑,緑色,緑です
+jp,colors,colors_04,きいろ,yellow,きいろ,黄色,黄色い,黄色です
+jp,colors,colors_05,くろ,black,くろ,黒,黒色,黒いです
+jp,colors,colors_06,しろ,white,しろ,白,白色,白いです
+jp,colors,colors_07,オレンジ,orange,オレンジ,オレンジ色,オレンジです,オレンジの色
+jp,colors,colors_08,むらさき,purple,むらさき,紫,紫色,紫です
+jp,fruits,fruits_01,りんご,apple,りんご,リンゴ,りんごです,林檎
+jp,fruits,fruits_02,バナナ,banana,バナナ,ばなな,バナナです,一本のバナナ
+jp,fruits,fruits_03,オレンジ,orange,オレンジ,オレンジです,みかん,蜜柑
+jp,fruits,fruits_04,いちご,strawberry,いちご,イチゴ,いちごです,苺
+jp,fruits,fruits_05,ぶどう,grape,ぶどう,ブドウ,ぶどうです,葡萄
+jp,directions,directions_01,ひだり,left,ひだり,左,左です,左に
+jp,directions,directions_02,みぎ,right,みぎ,右,右です,右に
+jp,directions,directions_03,まっすぐ,straight ahead,まっすぐ,真っ直ぐ,まっすぐです,直進
+jp,directions,directions_04,とまれ,stop,とまれ,止まれ,ストップ,止まって
+jp,directions,directions_05,もどる,turn back,もどる,戻る,戻って,引き返す
+jp,basic_info,basic_info_01,はい,yes,はい,ええ,そうです,はいそうです
+jp,basic_info,basic_info_02,いいえ,no,いいえ,いや,違います,そうじゃない
+jp,basic_info,basic_info_03,私の名前は,my name is,私の名前は,私は,と申します,です
+jp,basic_info,basic_info_04,から来ました,i am from,から来ました,出身です,から来ました,の出身です
+jp,basic_info,basic_info_05,わかりません,i don't understand,わかりません,分かりません,わからない,理解できません

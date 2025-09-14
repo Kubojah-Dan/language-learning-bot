@@ -1,0 +1,44 @@
+language,category,intent_id,canonical,english_translation,variant_1,variant_2,variant_3,variant_4
+de,greetings,greetings_01,hallo,hello,hallo,halo,hallo da,moin
+de,greetings,greetings_02,guten tag,good day,guten tag,tag,guten,schönen tag
+de,greetings,greetings_03,guten morgen,good morning,guten morgen,morgen,morgen zusammen,schönen morgen
+de,greetings,greetings_04,guten abend,good evening,guten abend,abend,nabend,schönen abend
+de,greetings,greetings_05,wie geht es ihnen,how are you (formal),wie geht es ihnen,wie gehts,wie geht es dir,wie läufts
+de,greetings,greetings_06,mir geht es gut,i am fine,mir geht es gut,gut danke,mir gehts gut,alles gut
+de,greetings,greetings_07,danke,thank you,danke,dankeschön,vielen dank,danke sehr
+de,greetings,greetings_08,bitte,please,bitte,bitteschön,bitte sehr,ja bitte
+de,greetings,greetings_09,auf wiedersehen,goodbye,auf wiedersehen,wiedersehen,tschüss,ciao
+de,greetings,greetings_10,bis bald,see you soon,bis bald,bis später,bis dann,wir sehen uns
+de,numbers,numbers_01,eins,one,eins,ein,nummer eins,die eins
+de,numbers,numbers_02,zwei,two,zwei,nummer zwei,die zwei,zwo
+de,numbers,numbers_03,drei,three,drei,nummer drei,die drei,drei mal
+de,numbers,numbers_04,vier,four,vier,nummer vier,die vier,viere
+de,numbers,numbers_05,fünf,five,fünf,nummer fünf,die fünf,fünfe
+de,numbers,numbers_06,sechs,six,sechs,nummer sechs,die sechs,sechse
+de,numbers,numbers_07,sieben,seven,sieben,nummer sieben,die sieben,siebne
+de,numbers,numbers_08,acht,eight,acht,nummer acht,die acht,achte
+de,numbers,numbers_09,neun,nine,neun,nummer neun,die neun,neune
+de,numbers,numbers_10,zehn,ten,zehn,nummer zehn,die zehn,zehne
+de,colors,colors_01,rot,red,rot,rote,rotes,die farbe rot
+de,colors,colors_02,grün,green,grün,grüne,grünes,die farbe grün
+de,colors,colors_03,blau,blue,blau,blaue,blaues,die farbe blau
+de,colors,colors_04,gelb,yellow,gelb,gelbe,gelbes,die farbe gelb
+de,colors,colors_05,schwarz,black,schwarz,schwarze,schwarzes,die farbe schwarz
+de,colors,colors_06,weiß,white,weiß,weiße,weißes,die farbe weiß
+de,colors,colors_07,orange,orange,orange,orangefarben,orangenes,die farbe orange
+de,colors,colors_08,lila,purple,lila,violett,lilane,die farbe lila
+de,fruits,fruits_01,apfel,apple,apfel,der apfel,ein apfel,äpfel
+de,fruits,fruits_02,banane,banana,banane,die banane,eine banane,bananen
+de,fruits,fruits_03,orange,orange,orange,die orange,eine orange,orangen
+de,fruits,fruits_04,erdbeere,strawberry,erdbeere,die erdbeere,eine erdbeere,erdbeeren
+de,fruits,fruits_05,traube,grape,traube,die traube,eine traube,trauben
+de,directions,directions_01,links,left,links,nach links,geh links,linke seite
+de,directions,directions_02,rechts,right,rechts,nach rechts,geh rechts,rechte seite
+de,directions,directions_03,geradeaus,straight ahead,geradeaus,immer geradeaus,weiter geradeaus,direkt voraus
+de,directions,directions_04,stopp,stop,stopp,halt,anhalten,stopp hier
+de,directions,directions_05,umkehren,turn back,umkehren,zurück,geh zurück,umdrehen
+de,basic_info,basic_info_01,ja,yes,ja,jawohl,jo,jap
+de,basic_info,basic_info_02,nein,no,nein,nö,ne,niemals
+de,basic_info,basic_info_03,mein name ist,my name is,mein name ist,ich heiße,ich bin,ich bin der
+de,basic_info,basic_info_04,ich komme aus,i am from,ich komme aus,ich bin aus,ich stamme aus,heimat ist
+de,basic_info,basic_info_05,ich verstehe nicht,i don't understand,ich verstehe nicht,verstehe nicht,ich verstehs nicht,keine ahnung
